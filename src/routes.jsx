@@ -7,7 +7,6 @@ import {
 } from "react-router-dom";
 import { Layout } from "./pages/Layout";
 import { Single } from "./pages/Single";
-import { Demo } from "./pages/Demo";
 import { Characters } from "./pages/Characters";
 import { Planet } from "./pages/Planet";
 
@@ -27,7 +26,6 @@ export const router = createBrowserRouter(
       {/* Dynamic route for single items */}
       <Route path="/planet/:theId" element={<Planet />} />
       {/* Dynamic route for planet details */}
-      <Route path="/demo" element={<Demo />} />
     </Route>
   )
 );
